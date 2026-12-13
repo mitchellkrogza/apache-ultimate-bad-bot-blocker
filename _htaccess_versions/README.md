@@ -4,7 +4,7 @@
 ## Copyright - https://github.com/mitchellkrogza
 
 _______________
-#### Version: V3.2026.12.2786
+#### Version: V3.2026.12.2787
 #### Bad Referrer Count: 7115
 #### Bad Bot Count: 699
 ____________________
